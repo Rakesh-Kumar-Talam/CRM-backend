@@ -23,7 +23,7 @@ export const env = {
 	port: process.env.PORT ? parseInt(process.env.PORT, 10) : (local.PORT ? parseInt(local.PORT, 10) : 4000),
 	
 	// MongoDB Atlas configuration (required)
-	mongoUri: process.env.MONGO_URI || local.MONGO_URI || 'mongodb+srv://rakesh22bce7907_db_user:Ab14fi0jGvjS2wJp@crm.vtif66a.mongodb.net/?retryWrites=true&w=majority&appName=CRM',
+	mongoUri: process.env.MONGO_URI || local.MONGO_URI || <your mongodb atlas uri>,
 	
 	// JWT configuration
 	jwtSecret: process.env.JWT_SECRET || local.JWT_SECRET || 'dev-secret-change',
