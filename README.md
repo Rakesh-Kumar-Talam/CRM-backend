@@ -1,3 +1,8 @@
+# CRM Frontend
+
+##For Frontend please refer to the below repository
+###https://github.com/Rakesh-Kumar-Talam/CRM-frontend
+
 # CRM Backend
 
 A comprehensive Customer Relationship Management (CRM) backend system built with Node.js, TypeScript, and MongoDB. This system provides AI-powered customer segmentation, email campaign management, and automated messaging capabilities.
